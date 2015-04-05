@@ -1,10 +1,10 @@
-Accurate REST
-=============
-Consumer Driven Contracts verifier for Java
-
 # Introduction
 
-We would like to use the Wiremock's JSON stub definitions as a point of entry to our approach of Consumer Driven Contracts (CDC). From these JSON stub definitions we would like to generate Acceptance tests that will allow you to start using CDC as TDD from architecture point of view.
+Just to make long story short - AccuREST is a tool for Consumer Driven Contract (CDC) development. AccuREST ships easy DSL for describing REST contracts for JVM-based applications. The contract DSL is used by AccuREST for two things:
+* generating Wiremock's JSON stub definitions, allowing rapid development of the consumer side,
+* generating Spock's acceptance tests for the server - to verify if your API implementation is compliant with the contract.
+
+By using AccuREST you can move TDD to an architecture level.
 
 # Notations
 
