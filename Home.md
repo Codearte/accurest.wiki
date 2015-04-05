@@ -1,3 +1,3 @@
 Welcome to the AccuREST Wiki!
 
-Please follow to the [1.-Introduction](Introduction) page to start your journey with Consumer Driven Contracts in JVM
+Please follow to the [Introduction page](1.-Introduction) to start your journey with Consumer Driven Contracts in JVM
